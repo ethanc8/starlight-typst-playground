@@ -12,6 +12,10 @@
   "dependencies": {
     "@astrojs/starlight": "^0.37.1",
     "astro": "^5.6.1",
+    "astro-typst": "^0.12.1",
+    "@myriaddreamin/typst-ts-node-compiler": ">=0.6.1-rc2",
+    "@myriaddreamin/typst-ts-renderer": ">=0.6.1-rc2",
+    "@myriaddreamin/typst.ts": ">=0.6.1-rc2",
     "sharp": "^0.34.2"
   }
 }
